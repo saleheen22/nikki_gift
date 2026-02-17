@@ -1,33 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# A Fearless Valentine — SEMO Branded 💌
 
-## Getting Started
+A special Valentine's card for Nikki, built with the **Southeast Missouri State University (SEMO)** brand identity. Features Oakley the dog delivering a heartfelt message with beautiful animations.
 
-First, run the development server:
+## ✨ Features
+
+- **SEMO Brand Theme** — Uses official SEMO colors (Red `#C8102E`, Charcoal `#212121`, Off-White `#FFF9EB`) and brand fonts (Jockey One, Besley, Barlow)
+- **Interactive 3D Background** — Three.js scene with orbiting photos, particles, and sparkles
+- **Two-Phase Reveal** — Oakley greets the recipient, then reveals the Valentine's message
+- **Typewriter Effect** — Animated text typing for an engaging experience
+- **Fully Responsive** — Mobile-first design that scales beautifully on larger screens
+- **Smooth Animations** — Powered by Framer Motion
+
+## 🛠 Tech Stack
+
+- [Next.js 16](https://nextjs.org) (App Router)
+- [React Three Fiber](https://docs.pmnd.rs/react-three-fiber) + [Drei](https://github.com/pmndrs/drei)
+- [Framer Motion](https://www.framer.com/motion/)
+- [Tailwind CSS](https://tailwindcss.com)
+- [TypeScript](https://www.typescriptlang.org)
+
+## 🚀 Getting Started
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view it.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📦 Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project is optimized for deployment on **Vercel**:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 SEMO Brand Guidelines
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Colors and typography follow the [SEMO Brand Guidelines](https://semo.edu/marketing-communications/brand/brand-guidelines).
 
 ## Deploy on Vercel
 
